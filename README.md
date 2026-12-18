@@ -142,25 +142,25 @@ const developer = {
 <!-- Top Languages reflects repository language usage, not overall proficiency. -->
 
 <div align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yumazinglife-sudocat&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="GitHub statistics" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yumazinglife-sudocat&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="Top languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=yumazinglife-sudo&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="GitHub statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yumazinglife-sudo&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=yumazinglife-sudocat&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=7B2FFF&amp;fire=FF2E63&amp;currStreakLabel=00C9FF" alt="GitHub contribution streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=yumazinglife-sudo&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=7B2FFF&amp;fire=FF2E63&amp;currStreakLabel=00C9FF" alt="GitHub contribution streak" />
 </div>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yumazinglife-sudocat&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20Activity" alt="GitHub activity graph" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yumazinglife-sudo&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20Activity" alt="GitHub activity graph" />
 </div>
 
 ## 🐍 Contributions, but Make Them Snackable
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumazinglife-sudocat/yumazinglife-sudocat/output/github-contribution-grid-snake.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumazinglife-sudocat/yumazinglife-sudocat/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/yumazinglife-sudocat/yumazinglife-sudocat/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yumazinglife-sudo/yumazinglife-sudo/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yumazinglife-sudo/yumazinglife-sudo/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/yumazinglife-sudo/yumazinglife-sudo/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
