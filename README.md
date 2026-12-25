@@ -11,7 +11,7 @@ GITHUB PROFILE README — QUICK CUSTOMIZATION
    - YOUR_LOCATION
 
 2. In the top banner URL, replace YOUR%20NAME with your URL-encoded name.
-   Example: Michael%20Lee
+   Example: Yuma Suzuki
 
 3. Remove any technologies that do not accurately represent your experience.
 
